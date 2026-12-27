@@ -1,0 +1,12 @@
+# Java
+*.class
+target/
+.gradle/
+build/
+.idea/
+*.iml
+.env
+
+# Editors / OS
+.DS_Store
+Thumbs.db
