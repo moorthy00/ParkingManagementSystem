@@ -1,5 +1,7 @@
 # Parking Management System
 
+![CI](https://github.com/moorthy00/ParkingManagementSystem/actions/workflows/ci.yml/badge.svg)
+
 A web-based parking management application for booking, managing, and tracking parking slots. Administrators can monitor slot availability and bookings, while users can log in and book a slot.
 
 ## Contents
